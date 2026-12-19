@@ -24,6 +24,16 @@ rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil
 rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://epg.iill.top/logo/四川卫视.png" group-title="4K频道",四川卫视4K rtsp
 rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://epg.iill.top/logo/天津卫视.png" group-title="4K频道",天津卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://epg.iill.top/logo/重庆卫视.png" group-title="4K频道",重庆卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://epg.iill.top/logo/辽宁卫视.png" group-title="4K频道",辽宁卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://epg.iill.top/logo/贵州卫视.png" group-title="4K频道",贵州卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://epg.iill.top/logo/江西卫视.png" group-title="4K频道",江西卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil
 #EXTINF:-1 tvg-name="河北4K" tvg-logo="https://epg.iill.top/logo/河北卫视.png" group-title="4K频道",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-name="苏州4K" tvg-logo="https://logo.catvod.com/苏州4K.png" group-title="4K频道",苏州4K
