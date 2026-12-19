@@ -39,9 +39,9 @@ https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-name="苏州4K" tvg-logo="https://logo.catvod.com/苏州4K.png" group-title="4K频道",苏州4K
 https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://epg.iill.top/logo/纯享4K.png" group-title="4K频道",爱上4K·UHD「TG jack」
+http://nas.sphinger.cn:11012/rtp/239.3.1.236:2000
 http://bit.famcloud.top:9878/rtp/239.3.1.236:2000
 http://owvpn.famcloud.top:9878/rtp/239.3.1.236:2000
-http://nas.sphinger.cn:11012/rtp/239.3.1.236:2000
 #EXTINF:-1 tvg-name="纯享4K" tvg-logo="https://epg.iill.top/logo/纯享4K.png" group-title="4K频道",纯享4K·UHD「China TV」
 
 #EXTINF:-1 tvg-name="欢笑剧场4K" tvg-logo="https://epg.iill.top/logo/欢笑剧场.png" group-title="4K频道",欢笑剧场4K「WXK&ChinaTV」
@@ -293,6 +293,16 @@ rtsp://150.138.8.132/PLTV/88888888/224/3221227453/527738500.smil
 rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://epg.iill.top/logo/四川卫视.png" group-title="卫视频道",四川卫视4K rtsp
 rtsp://150.138.8.132/PLTV/88888888/224/3221227335/527738522.smil
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://epg.iill.top/logo/天津卫视.png" group-title="卫视频道",天津卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227473/552212389.smil
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://epg.iill.top/logo/重庆卫视.png" group-title="卫视频道",重庆卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227470/552212413.smil
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://epg.iill.top/logo/辽宁卫视.png" group-title="卫视频道",辽宁卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227348/552212336.smil
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://epg.iill.top/logo/贵州卫视.png" group-title="卫视频道",贵州卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227375/552212401.smil
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://epg.iill.top/logo/江西卫视.png" group-title="卫视频道",江西卫视4K rtsp
+rtsp://150.138.8.132/PLTV/88888888/224/3221227352/552216932.smil
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://epg.iill.top/logo/山东卫视.png" group-title="卫视频道",山东卫视
 http://122.4.104.104:80/00/SNM/CHANNEL10000301/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.iill.top/logo/北京卫视.png" group-title="卫视频道",北京卫视
@@ -513,12 +523,17 @@ http://happy2015.synology.me:4000/rtp/239.3.1.250:8001
 http://123.122.138.20:4022/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-name="淘电影" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",淘电影「S2」
 http://111.193.226.243:7089/rtp/239.3.1.250:8001
-#EXTINF:-1 tvg-name="淘电影" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",超清4K「S2」
-http://111.193.226.243:7089/rtp/239.3.1.249:8001
+#EXTINF:-1 tvg-name="淘剧场" tvg-logo="https://logo.catvod.com/淘剧场.png" group-title="电影频道",淘剧场「S3&S2」
+http://happy2015.synology.me:4000/rtp/239.3.1.95:8001
+http://111.193.226.243:7089/rtp/239.3.1.95:8001
+#EXTINF:-1 tvg-name="淘电影" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",超清4K「S3&S2」
 http://happy2015.synology.me:4000/rtp/239.3.1.249:8001
-#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",爱上4K「S2」
+http://111.193.226.243:7089/rtp/239.3.1.249:8001
+#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",爱上4K「S3&S2」
+http://happy2015.synology.me:4000/rtp/239.3.1.236:2000
 http://111.193.226.243:7089/rtp/239.3.1.236:2000
-#EXTINF:-1 tvg-name="IPTV星影" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",IPTV星影「S2」
+#EXTINF:-1 tvg-name="IPTV星影" tvg-logo="https://logo.catvod.com/淘电影.png" group-title="电影频道",IPTV星影「S3&S2」
+http://happy2015.synology.me:4000/rtp/239.3.1.94:4120
 http://111.193.226.243:7089/rtp/239.3.1.94:4120
 #EXTINF:-1 tvg-id="龙华电影" tvg-name="龙华电影" tvg-logo="https://epg.iill.top/logo/龙华电影.png" group-title="电影频道",龙华电影
 http://8.fast.hidns.vip/163189/lhdy
